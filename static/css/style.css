@@ -1,0 +1,713 @@
+
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+
+/* ===========================
+   BODY
+=========================== */
+
+/* ===========================
+   BODY
+=========================== */
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(-45deg, #4facfe, #00f2fe, #6a11cb, #2575fc);
+
+    background-size: 400% 400%;
+
+    animation: gradient 12s ease infinite;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+@keyframes gradient{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+body.dark{
+
+background:#111827;
+
+}
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+/* ===========================
+   GLASS CARD
+=========================== */
+
+.glass-card{
+
+width:700px;
+
+max-width:95%;
+
+padding:40px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(20px);
+
+-webkit-backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+text-align:center;
+
+animation:fadeIn .8s;
+
+}
+
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1{
+
+    font-size:52px;
+
+    font-weight:800;
+
+    color:rgb(255, 255, 255);
+
+    margin-bottom:15px;
+
+}
+
+
+h2{
+
+font-size:32px;
+
+margin-top:15px;
+
+color:white;
+
+}
+
+
+h3{
+
+font-size:22px;
+
+font-weight:400;
+
+color:#f4f4f4;
+
+margin-bottom:20px;
+
+}
+
+
+.description{
+
+font-size:18px;
+
+line-height:30px;
+
+color:white;
+
+margin-bottom:30px;
+
+}
+
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+
+font-size:70px;
+
+color:#ff4d6d;
+
+margin-bottom:15px;
+
+animation:pulse 2s infinite;
+
+}
+
+
+@keyframes pulse{
+
+0%{transform:scale(1);}
+
+50%{transform:scale(1.15);}
+
+100%{transform:scale(1);}
+
+}
+
+
+/* ===========================
+   UPLOAD BOX
+=========================== */
+
+.upload-box{
+
+display:block;
+
+padding:35px;
+
+border:3px dashed white;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:.4s;
+
+margin-bottom:20px;
+
+}
+
+
+.upload-box:hover{
+
+background:rgba(255,255,255,.15);
+
+transform:scale(1.02);
+
+}
+
+
+.upload-box i{
+
+font-size:55px;
+
+color:white;
+
+margin-bottom:15px;
+
+display:block;
+
+}
+
+
+.upload-box span{
+
+font-size:22px;
+
+color:white;
+
+}
+
+
+input[type=file]{
+
+display:none;
+
+}
+
+
+/* ===========================
+   IMAGE PREVIEW
+=========================== */
+
+#preview,
+
+.result-image{
+
+display:block;
+
+margin:20px auto;
+
+max-width:300px;
+
+width:100%;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+button{
+
+cursor:pointer;
+
+border:none;
+
+border-radius:50px;
+
+padding:18px 40px;
+
+font-size:20px;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+
+.predict-btn{
+
+background:#00c853;
+
+color:white;
+
+margin-top:20px;
+
+}
+
+
+.predict-btn:hover{
+
+background:#00a844;
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+
+.download-btn{
+
+background:#ff9800;
+
+color:white;
+
+margin:10px;
+
+}
+
+
+.download-btn:hover{
+
+background:#fb8c00;
+
+transform:scale(1.05);
+
+}
+
+
+.back-btn{
+
+background:#2979ff;
+
+color:white;
+
+margin:10px;
+
+}
+
+
+.back-btn:hover{
+
+background:#1565c0;
+
+transform:scale(1.05);
+
+}
+
+
+.theme-btn{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+background:white;
+
+color:#222;
+
+font-size:22px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+
+}
+
+
+/* ===========================
+   STATUS ICON
+=========================== */
+
+.status{
+
+font-size:90px;
+
+margin:20px 0;
+
+animation:bounce 1s;
+
+}
+
+
+.success{
+
+color:#00e676;
+
+}
+
+
+.danger{
+
+color:#ff1744;
+
+}
+
+
+@keyframes bounce{
+
+0%{
+
+transform:scale(.4);
+
+}
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+/* ===========================
+   PROGRESS CIRCLE
+=========================== */
+
+.progress-circle{
+
+position:relative;
+
+width:180px;
+
+height:180px;
+
+margin:30px auto;
+
+}
+
+
+.progress-circle svg{
+
+transform:rotate(-90deg);
+
+}
+
+
+.bg{
+
+fill:none;
+
+stroke:#dcdcdc;
+
+stroke-width:12;
+
+}
+
+
+.progress{
+
+fill:none;
+
+stroke:#00e676;
+
+stroke-width:12;
+
+stroke-linecap:round;
+
+transition:2s;
+
+}
+
+
+.progress-text{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+font-size:30px;
+
+font-weight:bold;
+
+color:white;
+
+}
+
+
+/* ===========================
+   TABLE
+=========================== */
+
+table{
+
+width:100%;
+
+margin-top:25px;
+
+border-collapse:collapse;
+
+background:white;
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+
+th{
+
+background:#2979ff;
+
+color:white;
+
+padding:15px;
+
+font-size:18px;
+
+}
+
+
+td{
+
+padding:14px;
+
+font-size:16px;
+
+text-align:center;
+
+border-bottom:1px solid #ddd;
+
+}
+
+
+tr:hover{
+
+background:#f5f5f5;
+
+}
+
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+
+.button-group{
+
+margin-top:30px;
+
+}
+
+
+/* ===========================
+   LOADING
+=========================== */
+
+#loading{
+
+display:none;
+
+margin-top:30px;
+
+color:white;
+
+}
+
+
+.loader{
+
+width:70px;
+
+height:70px;
+
+margin:auto;
+
+border:8px solid rgba(255,255,255,.4);
+
+border-top:8px solid white;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+
+@keyframes spin{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.glass-card{
+
+padding:25px;
+
+}
+
+h1{
+
+font-size:30px;
+
+}
+
+h2{
+
+font-size:24px;
+
+}
+
+h3{
+
+font-size:18px;
+
+}
+
+.description{
+
+font-size:16px;
+
+}
+
+.upload-box span{
+
+font-size:18px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:15px;
+
+}
+
+.result-image{
+
+max-width:220px;
+
+}
+
+.progress-circle{
+
+transform:scale(.85);
+
+}
+
+}
